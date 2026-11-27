@@ -1,0 +1,72 @@
+{
+  "posts": [
+    {
+      "title": "Supply Chain Attacks Are Evolving. Are Our Defenses Keeping Up?",
+      "link": "https://shellvoide.com/blog/supply-chain-attacks-are-evolving-are-our-defenses-keeping-up",
+      "pubDate": "2026-11-25T00:00:00.000Z",
+      "description": "Attackers no longer need to break your software when they can borrow the trust you place in someone else's. Through two documented incidents, the 3CX compromise and TeamPCP's hijac…",
+      "categories": [
+        "shellvoide-blog",
+        "supply-chain-security",
+        "third-party-risk",
+        "ci-cd-security",
+        "github-actions",
+        "3cx",
+        "trivy",
+        "teampcp",
+        "ai-security",
+        "threat-intelligence",
+        "appsec"
+      ],
+      "author": "info@shellvoide.com (Shellvoide)",
+      "image": "https://shellvoide.com/blog/static/images/og-image.png"
+    },
+    {
+      "title": "We Found 3 CVEs in Composer: Command Execution, a Token Leak and a Zip Escape",
+      "link": "https://shellvoide.com/blog/composer-lockfile-rce-token-leak-zip-slip",
+      "pubDate": "2026-11-11T00:00:00.000Z",
+      "description": "We found three vulnerabilities in Composer, the PHP package manager. One extra key in composer.lock could make Composer run a command during install, even with plugins and scripts…",
+      "categories": [
+        "composer",
+        "php",
+        "supply-chain",
+        "command-injection",
+        "credential-leak",
+        "zip-slip",
+        "path-traversal",
+        "cwe-78",
+        "cwe-522",
+        "cwe-22",
+        "vulnerability-research",
+        "case-study",
+        "disclosure",
+        "appsec"
+      ],
+      "author": "info@shellvoide.com (Shellvoide)",
+      "image": "https://shellvoide.com/blog/static/images/og-image.png"
+    },
+    {
+      "title": "Unclosed Quotes Burn CPU, Unescaped Dollars Run PHP: ReDoS and Code Injection in sqlparse",
+      "link": "https://shellvoide.com/blog/sqlparse-redos-php-code-injection",
+      "pubDate": "2026-11-09T00:00:00.000Z",
+      "description": "sqlparse 0.6.1, the project's final release, fixed two bugs we reported in its formatter. A newline-splitting regex went quadratic on quotes that never close, so 16 KB of backslash…",
+      "categories": [
+        "sqlparse",
+        "redos",
+        "code-injection",
+        "python",
+        "php",
+        "denial-of-service",
+        "output-encoding",
+        "cwe-1333",
+        "cwe-94",
+        "vulnerability-research",
+        "case-study",
+        "disclosure",
+        "appsec"
+      ],
+      "author": "info@shellvoide.com (Shellvoide)",
+      "image": "https://shellvoide.com/blog/static/images/og-image.png"
+    }
+  ]
+}

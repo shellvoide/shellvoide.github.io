@@ -1,6 +1,30 @@
 {
   "posts": [
     {
+      "title": "A Security Flaw in AsyncSSH Turns File Downloads into an Attack Vector",
+      "link": "https://shellvoide.com/blog/asyncssh-security-flaw-file-downloads-attack-vector",
+      "pubDate": "2026-12-01T00:00:00.000Z",
+      "description": "AsyncSSH is the asyncio SSH and SFTP library a large part of the Python world uses to move files between machines. When its SFTP client downloaded a directory recursively, it recre…",
+      "categories": [
+        "klue",
+        "asyncssh",
+        "python",
+        "sftp",
+        "ssh",
+        "symlink",
+        "path-traversal",
+        "arbitrary-file-write",
+        "cwe-22",
+        "cwe-59",
+        "vulnerability-research",
+        "case-study",
+        "disclosure",
+        "appsec"
+      ],
+      "author": "info@shellvoide.com (Shellvoide)",
+      "image": "https://shellvoide.com/blog/static/images/og-image.png"
+    },
+    {
       "title": "Supply Chain Attacks Are Evolving. Are Our Defenses Keeping Up?",
       "link": "https://shellvoide.com/blog/supply-chain-attacks-are-evolving-are-our-defenses-keeping-up",
       "pubDate": "2026-11-25T00:00:00.000Z",
@@ -37,29 +61,6 @@
         "cwe-78",
         "cwe-522",
         "cwe-22",
-        "vulnerability-research",
-        "case-study",
-        "disclosure",
-        "appsec"
-      ],
-      "author": "info@shellvoide.com (Shellvoide)",
-      "image": "https://shellvoide.com/blog/static/images/og-image.png"
-    },
-    {
-      "title": "Unclosed Quotes Burn CPU, Unescaped Dollars Run PHP: ReDoS and Code Injection in sqlparse",
-      "link": "https://shellvoide.com/blog/sqlparse-redos-php-code-injection",
-      "pubDate": "2026-11-09T00:00:00.000Z",
-      "description": "sqlparse 0.6.1, the project's final release, fixed two bugs we reported in its formatter. A newline-splitting regex went quadratic on quotes that never close, so 16 KB of backslash…",
-      "categories": [
-        "sqlparse",
-        "redos",
-        "code-injection",
-        "python",
-        "php",
-        "denial-of-service",
-        "output-encoding",
-        "cwe-1333",
-        "cwe-94",
         "vulnerability-research",
         "case-study",
         "disclosure",

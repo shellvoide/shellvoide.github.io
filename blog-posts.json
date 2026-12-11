@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "title": "Archive Extraction Becomes an Attack Surface: Four Vulnerabilities in node-tar",
+      "link": "https://shellvoide.com/blog/node-tar-archive-extraction-attack-surface",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "description": "node-tar is the tar library the Node.js world uses to pack and unpack .tgz files, with about 131 million downloads a week. KLUE, our autonomous security agent, found four ways a cr…",
+      "categories": [
+        "klue",
+        "node-tar",
+        "tar",
+        "npm",
+        "nodejs",
+        "javascript",
+        "archive-extraction",
+        "denial-of-service",
+        "deadlock",
+        "parser-differential",
+        "supply-chain",
+        "cwe-667",
+        "cwe-436",
+        "cwe-248",
+        "vulnerability-research",
+        "case-study",
+        "disclosure",
+        "appsec"
+      ],
+      "author": "info@shellvoide.com (Shellvoide)",
+      "image": "https://shellvoide.com/blog/static/images/og-image.png"
+    },
+    {
       "title": "A Comparative Security Analysis of AI Coding Harnesses",
       "link": "https://shellvoide.com/blog/a-comparative-security-analysis-of-ai-coding-harnesses",
       "pubDate": "2026-12-09T00:00:00.000Z",
@@ -38,27 +66,6 @@
         "vulnerability-research",
         "case-study",
         "disclosure",
-        "appsec"
-      ],
-      "author": "info@shellvoide.com (Shellvoide)",
-      "image": "https://shellvoide.com/blog/static/images/og-image.png"
-    },
-    {
-      "title": "Supply Chain Attacks Are Evolving. Are Our Defenses Keeping Up?",
-      "link": "https://shellvoide.com/blog/supply-chain-attacks-are-evolving-are-our-defenses-keeping-up",
-      "pubDate": "2026-11-25T00:00:00.000Z",
-      "description": "Attackers no longer need to break your software when they can borrow the trust you place in someone else's. Through two documented incidents, the 3CX compromise and TeamPCP's hijac…",
-      "categories": [
-        "shellvoide-blog",
-        "supply-chain-security",
-        "third-party-risk",
-        "ci-cd-security",
-        "github-actions",
-        "3cx",
-        "trivy",
-        "teampcp",
-        "ai-security",
-        "threat-intelligence",
         "appsec"
       ],
       "author": "info@shellvoide.com (Shellvoide)",

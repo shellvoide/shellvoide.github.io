@@ -1,6 +1,26 @@
 {
   "posts": [
     {
+      "title": "2026 in Review: Shellvoide's Security Research and Discoveries",
+      "link": "https://shellvoide.com/blog/2026-in-review-shellvoide-security-research",
+      "pubDate": "2026-12-25T00:00:00.000Z",
+      "description": "A look back at our 2026 research: 51 vulnerability reports, 41 confirmed vulnerabilities across 16 open-source projects, 26 assigned CVEs, and four one-click findings in TikTok and…",
+      "categories": [
+        "shellvoide-blog",
+        "year-in-review",
+        "vulnerability-research",
+        "cve",
+        "coordinated-disclosure",
+        "open-source-security",
+        "klue",
+        "ai-pentesting",
+        "attack-graphs",
+        "appsec"
+      ],
+      "author": "info@shellvoide.com (Shellvoide)",
+      "image": "https://shellvoide.com/blog/static/images/2026-in-review/klue-pentest-overview.png"
+    },
+    {
       "title": "Azure Managed Identities: And How They Can Act as an Attack Surface",
       "link": "https://shellvoide.com/blog/azure-managed-identities-attack-surface",
       "pubDate": "2026-12-18T00:00:00.000Z",
@@ -43,25 +63,6 @@
         "vulnerability-research",
         "case-study",
         "disclosure",
-        "appsec"
-      ],
-      "author": "info@shellvoide.com (Shellvoide)",
-      "image": "https://shellvoide.com/blog/static/images/og-image.png"
-    },
-    {
-      "title": "A Comparative Security Analysis of AI Coding Harnesses",
-      "link": "https://shellvoide.com/blog/a-comparative-security-analysis-of-ai-coding-harnesses",
-      "pubDate": "2026-12-09T00:00:00.000Z",
-      "description": "An AI coding agent is a model wrapped in a harness, and the harness decides what the model is allowed to touch. We compared Claude Code, OpenAI Codex and OMP (Oh My Pi) through the…",
-      "categories": [
-        "shellvoide-blog",
-        "ai-security",
-        "coding-agents",
-        "agent-harness",
-        "claude-code",
-        "openai-codex",
-        "oh-my-pi",
-        "prompt-injection",
         "appsec"
       ],
       "author": "info@shellvoide.com (Shellvoide)",

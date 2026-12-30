@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "currency": "USD",
+  "monthly": {
+    "priceCents": 250000,
+    "cycle": "month",
+    "included": {
+      "pentest": 1,
+      "vulnerabilityAssessment": 1,
+      "codeAudit": 1,
+      "apk": 1
+    },
+    "covers": {
+      "pentestLinks": 8,
+      "pentestRepos": 2,
+      "vulnerabilityAssessmentLinks": 8,
+      "codeAuditRepos": 2,
+      "apkApps": 1
+    },
+    "extraCents": {
+      "pentestLink": 5000,
+      "pentestRepo": 5000,
+      "vulnerabilityAssessmentLink": 5000,
+      "codeAuditRepo": 10000,
+      "apkApp": 10000
+    }
+  },
+  "weekly": {
+    "priceCents": 600000,
+    "cycle": "week",
+    "included": {
+      "pentest": 1,
+      "vulnerabilityAssessment": 1,
+      "codeAudit": 1,
+      "apk": 1
+    },
+    "covers": {
+      "pentestLinks": 8,
+      "pentestRepos": 2,
+      "vulnerabilityAssessmentLinks": 8,
+      "codeAuditRepos": 2,
+      "apkApps": 1
+    },
+    "extraCents": {
+      "pentestLink": 5000,
+      "pentestRepo": 5000,
+      "vulnerabilityAssessmentLink": 5000,
+      "codeAuditRepo": 10000,
+      "apkApp": 10000
+    }
+  },
+  "starter": {
+    "priceCents": 6000,
+    "credits": 1440,
+    "concurrentScans": 1,
+    "cloudAudits": 0,
+    "m365Audits": 0,
+    "teamMembers": 0
+  },
+  "pro": {
+    "priceCents": 100000,
+    "credits": 6720,
+    "concurrentScans": 1,
+    "cloudAudits": 100,
+    "m365Audits": 100,
+    "teamMembers": 2
+  }
+}

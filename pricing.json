@@ -18,7 +18,7 @@
       "apkApps": 1
     },
     "extraCents": {
-      "pentestLink": 5000,
+      "pentestLink": 9000,
       "pentestRepo": 5000,
       "vulnerabilityAssessmentLink": 5000,
       "codeAuditRepo": 10000,
